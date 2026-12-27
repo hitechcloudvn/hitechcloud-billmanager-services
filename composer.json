@@ -1,0 +1,31 @@
+{
+    "name": "hitechcloud/billmanager-services",
+    "description": "ISPsystem BILLmanager 6 processing module to resell HiTechCloud Managed & Network Services",
+    "type": "project",
+    "license": "MIT",
+    "homepage": "https://github.com/hitechcloudvn/hitechcloud-billmanager-services",
+    "require": {
+        "php": ">=8.1",
+        "hitechcloud/billmanager-core": "^0.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "phpstan/phpstan": "^2.1"
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/hitechcloudvn/hitechcloud-billmanager-core"
+        }
+    ],
+    "config": {
+        "vendor-dir": "lib/hitechcloud-billmanager-services/vendor",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "autoload-dev": {
+        "psr-4": {
+            "HiTechCloud\\BillManager\\Services\\Tests\\": "tests/"
+        }
+    }
+}
